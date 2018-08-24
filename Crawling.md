@@ -22,36 +22,35 @@
 ### apis 
 
 - __init__
-create selenium web driver
-create logger 
-create txt file writer
-
+ create selenium web driver
+ create logger 
+ create txt file writer
 - createlogger
-initalize the logger.
+ initalize the logger.
 - createTxt
-initalize the txt file
+ initalize the txt file
 - setTxtColumn
-set the column lists
+ set the column lists
 - run
-starts crawling
+ starts crawling
 - close
-close the crawling module 
+ close the crawling module 
 
 - openpage
-openpage with web driver
+ openpage with web driver
 
 - login
-login sites if it is needs
+ login sites if it is needs
 
 - makeCateLinks
-make the url lists about site map 
+ make the url lists about site map 
 
 - naviSites 
-navigates site with url lists about site map
+ navigates site with url lists about site map
 
 - navigate
-open some category
-and iterate the pages 
-and iterate the open the individual articles 
+ open some category
+ and iterate the pages 
+ and iterate the open the individual articles 
 
 
