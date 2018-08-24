@@ -3,10 +3,10 @@
 ## Frameworks 
 
 - Common Libraries 
--- crawler base 
--- txt file writer 
--- txt file reader
--- txt preprocessor 
+ - crawler base 
+ - txt file writer 
+ - txt file reader
+ - txt preprocessor 
 
 - selenium driver 
 
