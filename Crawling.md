@@ -17,8 +17,7 @@
 - ytn 
 - naver ranking news
 
-## Crawler base 
-
+## Crawler detailed 
 ### apis 
 
 - __init__ :
@@ -47,3 +46,10 @@
  open some category
  and iterate the pages 
  and iterate the open the individual articles 
+
+## Directories 
+
+- Common 
+- Crawling 
+- NLPFramework
+- Data - crawling - sites 
