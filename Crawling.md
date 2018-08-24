@@ -15,5 +15,21 @@
 - bookcosmos , obtain pdfs  
 - joins keywords 
 - ytn 
-- naver ranking news 
+- naver ranking news
+
+## Crawler base 
+
+### apis 
+
+- createlogger
+- createTxt
+- setTxtColumn
+- close
+- openpage
+- run
+- login
+- makeCateLinks
+- naviSites 
+- navigate
+
 
